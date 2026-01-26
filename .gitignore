@@ -1,0 +1,5 @@
+# Keep output files tracked for easy sharing
+# Uncomment below if you prefer not to track generated files
+# output/*.gif
+# output/*.mp4
+# output/*.webm
